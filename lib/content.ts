@@ -68,12 +68,12 @@ export const content = {
   menu: {
     headline: "Built to cook in five and travel in five.",
     body: "Every dish passes three tests: it cooks in about five minutes, it’s still hot and crisp at your lobby, and it shares fresh ingredients with the rest of the menu.",
-    // TODO: confirm launch dishes + prices; swap illustrations for real photography
+    // TODO: confirm launch dishes + prices; replace sample photos with Tada's own food shots; add Beef when ready
     tiles: [
-      { key: "bowls", name: "Bowls", line: "A hot protein, rice or greens, one sauce. Built in minutes." },
-      { key: "shawarma", name: "Shawarma", line: "Wrapped to order and still warm when it reaches your lobby." },
-      { key: "biryani", name: "Biryani", line: "Fragrant rice, packed to arrive hot." },
-      { key: "beef", name: "Beef", line: "Sliced, seared and plated for the ride." },
+      { key: "bowls", name: "Bowls", img: "/menu/bowl.jpg", alt: "A grilled chicken bowl with rice, beans, guacamole, salsa and corn", line: "A hot protein, rice or greens, one sauce. Built in minutes." },
+      { key: "shawarma", name: "Shawarma", img: "/menu/shawarma.jpg", alt: "A grilled shawarma roll filled with sliced meat, lettuce and tomato", line: "Wrapped to order and still warm when it reaches your lobby." },
+      { key: "biryani", name: "Biryani", img: "/menu/biryani.jpg", alt: "A bowl of biryani rice topped with grilled chicken pieces", line: "Fragrant rice, packed to arrive hot." },
+      { key: "smoothies", name: "Smoothies", img: "/menu/smoothie.jpg", alt: "A tall glass of pink smoothie beside pears and almonds", line: "Blended to order and sealed for the ride." },
     ],
     // TODO: write "100% halal" only once confirmed
   },

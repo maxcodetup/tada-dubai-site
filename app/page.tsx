@@ -3,7 +3,6 @@ import { Wordmark } from "@/components/Logo";
 import { Fig } from "@/components/Figures";
 import Countdown from "@/components/Countdown";
 import HeroVideo from "@/components/HeroVideo";
-import { FoodBowl, FoodShawarma, FoodBiryani, FoodBeef } from "@/components/FoodFigures";
 import Waitlist from "@/components/Waitlist";
 import Faq from "@/components/Faq";
 import Reveal from "@/components/Reveal";
@@ -162,17 +161,17 @@ export default function Home() {
               <p className="mt-6 max-w-3xl text-lg text-muted sm:text-xl">{c.menu.body}</p>
             </Reveal>
             <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
-              {c.menu.tiles.map((t) => {
-                const Food = { bowls: FoodBowl, shawarma: FoodShawarma, biryani: FoodBiryani, beef: FoodBeef }[t.key as "bowls"];
-                return (
-                  <div key={t.key} className="flex flex-col rounded-card bg-blue-soft p-4 sm:p-5">
-                    <Food className="h-auto w-full" />
-                    <h3 className="mt-3">{t.name}</h3>
+              {c.menu.tiles.map((t) => (
+                <div key={t.key} className="flex flex-col overflow-hidden rounded-card bg-blue-soft">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={t.img} alt={t.alt} width={640} height={640} loading="lazy" className="aspect-square w-full object-cover" />
+                  <div className="p-4 sm:p-5">
+                    <h3>{t.name}</h3>
                     <p className="mt-1.5 text-[15px] leading-snug text-muted">{t.line}</p>
-                    <span className="label mt-3 text-blue">Coming soon</span>
+                    <span className="label mt-3 block text-blue">Coming soon</span>
                   </div>
-                );
-              })}
+                </div>
+              ))}
             </div>
           </div>
         </section>
