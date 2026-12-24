@@ -8,7 +8,7 @@ import { content } from "@/lib/content";
 const display = localFont({ src: "./fonts/bricolage.woff2", weight: "200 800", variable: "--f-display", display: "swap" });
 const body = localFont({ src: "./fonts/dm-sans.woff2", weight: "100 1000", variable: "--f-body", display: "swap" });
 
-const SITE_URL = "https://tada-dubai-site.vercel.app"; // TODO: swap for custom domain
+const SITE_URL = "https://eattada.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
