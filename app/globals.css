@@ -12,31 +12,34 @@
 
 html { scroll-behavior: smooth; }
 body {
+  font: 400 17px/1.65 var(--f-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
   background: #fff;
   color: var(--ink);
-  font-size: 1.0625rem;
-  line-height: 1.55;
   overflow-x: hidden;
 }
+h1, h2, h3, .display {
+  font-family: var(--f-display), system-ui, sans-serif;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(32px, 4.3vw, 54px); }
+h2 { font-size: clamp(28px, 3.8vw, 44px); }
+h3 { font-size: 21px; line-height: 1.2; font-weight: 700; }
 
 .dot-grid {
   background-image: radial-gradient(rgba(31, 63, 191, 0.08) 1.5px, transparent 1.5px);
   background-size: 16px 16px;
 }
 
-.display {
-  font-family: var(--font-inter), system-ui, sans-serif;
-  font-weight: 900;
-  letter-spacing: -0.02em;
-  line-height: 1.06;
-}
-
 .label {
-  font-family: var(--font-mono), ui-monospace, monospace;
+  font-family: var(--f-body), system-ui, sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   font-size: 0.78rem;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 /* 20-degree slash cut, echoing the logo */

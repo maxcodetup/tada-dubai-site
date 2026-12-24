@@ -38,7 +38,7 @@ export default function Countdown() {
   return (
     <div className="relative inline-block max-w-full" role="timer" aria-label="Ten minute countdown demo">
       <div className="label text-white/80 mb-2">Order to lobby</div>
-      <div className="relative font-mono text-yellow tabular-nums leading-none text-[22vw] sm:text-[9rem] font-medium tracking-tight">
+      <div className="relative font-display text-yellow tabular-nums leading-none text-[22vw] sm:text-[9rem] font-extrabold tracking-tight">
         {done ? <span className="display text-[16vw] sm:text-[7rem]">ta-da!</span> : fmt(remaining)}
         {done && !reduced && (
           <span aria-hidden="true" className="burst absolute inset-0 rounded-2xl border-4 border-yellow" />

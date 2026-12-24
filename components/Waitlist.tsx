@@ -84,7 +84,7 @@ export default function Waitlist() {
       <div className="sm:col-span-2 flex flex-col gap-3">
         <button
           type="submit" disabled={status === "sending"}
-          className="rounded-full bg-yellow px-8 py-4 font-black text-ink text-lg hover:brightness-95 disabled:opacity-60 sm:w-fit"
+          className="rounded-full bg-yellow px-8 py-4 font-bold text-ink text-lg hover:brightness-95 disabled:opacity-60 sm:w-fit"
         >
           {status === "sending" ? "Saving…" : content.waitlist.button}
         </button>

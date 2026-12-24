@@ -4,16 +4,9 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { content } from "@/lib/content";
 
-// Self-hosted (Inter variable covers 400/500/900; JetBrains Mono 400/500)
-const inter = localFont({ src: "./fonts/inter-var.woff2", weight: "100 900", variable: "--font-inter", display: "swap" });
-const mono = localFont({
-  src: [
-    { path: "./fonts/jbm-400.woff2", weight: "400" },
-    { path: "./fonts/jbm-500.woff2", weight: "500" },
-  ],
-  variable: "--font-mono",
-  display: "swap",
-});
+// Self-hosted equivalents of the Google Fonts in the typography system
+const display = localFont({ src: "./fonts/bricolage.woff2", weight: "200 800", variable: "--f-display", display: "swap" });
+const body = localFont({ src: "./fonts/dm-sans.woff2", weight: "100 1000", variable: "--f-body", display: "swap" });
 
 const SITE_URL = "https://tada-dubai-site.vercel.app"; // TODO: swap for custom domain
 
@@ -48,7 +41,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" dir="ltr" className={`${inter.variable} ${mono.variable}`}>
+    <html lang="en" dir="ltr" className={`${display.variable} ${body.variable}`}>
       <body className="font-sans antialiased">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
