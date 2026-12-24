@@ -2,6 +2,7 @@ import { content as c } from "@/lib/content";
 import { Wordmark } from "@/components/Logo";
 import { Fig, HeroMachine } from "@/components/Figures";
 import Countdown from "@/components/Countdown";
+import HeroVideo from "@/components/HeroVideo";
 import Waitlist from "@/components/Waitlist";
 import Faq from "@/components/Faq";
 import Reveal from "@/components/Reveal";
@@ -33,7 +34,8 @@ export default function Home() {
       <main id="main">
         {/* 4.2 Hero */}
         <section id="top" className="relative overflow-hidden bg-blue text-white slash-bottom pb-[8vw]">
-          <div className="mx-auto max-w-7xl px-5 pb-16 pt-28 sm:px-8 sm:pt-36">
+          <HeroVideo />
+          <div className="relative z-10 mx-auto max-w-7xl px-5 pb-16 pt-28 sm:px-8 sm:pt-36">
             <p className="label text-yellow">Dubai · Launching {c.launchMonth} {c.launchYear}</p>
             <h1 className="mt-5 max-w-4xl">{c.hero.headline}</h1>
             <p className="mt-6 max-w-xl text-lg text-white/90 sm:text-xl">{c.hero.sub}</p>
