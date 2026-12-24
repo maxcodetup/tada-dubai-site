@@ -36,15 +36,15 @@ export default function Countdown() {
   const done = remaining === 0;
 
   return (
-    <div className="relative inline-block" role="timer" aria-label="Ten minute countdown demo">
+    <div className="relative inline-block max-w-full" role="timer" aria-label="Ten minute countdown demo">
       <div className="label text-white/80 mb-2">Order to lobby</div>
       <div className="relative font-mono text-yellow tabular-nums leading-none text-[22vw] sm:text-[9rem] font-medium tracking-tight">
         {done ? <span className="display text-[16vw] sm:text-[7rem]">ta-da!</span> : fmt(remaining)}
         {done && !reduced && (
-          <span aria-hidden="true" className="burst absolute -inset-6 rounded-full border-[10px] border-yellow" />
+          <span aria-hidden="true" className="burst absolute inset-0 rounded-2xl border-4 border-yellow" />
         )}
       </div>
-      <div className="mt-4 flex gap-3 label">
+      <div className="mt-4 flex flex-wrap gap-3 label">
         <span className={`rounded-full border px-3 py-1 ${elapsed < 300 ? "bg-yellow text-ink border-yellow" : "border-white/40 text-white/70"}`}>
           Cook {fmt(cook)}
         </span>

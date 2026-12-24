@@ -161,7 +161,7 @@ export default function Home() {
             </Reveal>
             <div className="mt-10 grid gap-5 sm:grid-cols-3">
               {c.menu.tiles.map((t, i) => (
-                <div key={i} className="flex aspect-[4/3] items-center justify-center rounded-card border-2 border-dashed border-blue/40 bg-blue-soft">
+                <div key={i} className="flex aspect-[16/6] items-center sm:aspect-[4/3] justify-center rounded-card border-2 border-dashed border-blue/40 bg-blue-soft">
                   <span className="label text-blue">{t}</span>
                 </div>
               ))}

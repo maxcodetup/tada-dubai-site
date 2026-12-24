@@ -52,10 +52,10 @@ body {
 .ticker-track { animation: ticker 28s linear infinite; width: max-content; }
 
 @keyframes burst {
-  0% { transform: scale(0.2); opacity: 1; }
-  100% { transform: scale(1.6); opacity: 0; }
+  0% { transform: scale(0.5); opacity: 0.9; }
+  100% { transform: scale(1); opacity: 0; }
 }
-.burst { animation: burst 0.9s ease-out forwards; }
+.burst { animation: burst 0.9s ease-out forwards; pointer-events: none; }
 
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
 .on-white :focus-visible { outline-color: var(--blue); }
