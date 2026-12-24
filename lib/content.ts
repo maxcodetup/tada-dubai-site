@@ -68,7 +68,13 @@ export const content = {
   menu: {
     headline: "Built to cook in five and travel in five.",
     body: "Every dish passes three tests: it cooks in about five minutes, it’s still hot and crisp at your lobby, and it shares fresh ingredients with the rest of the menu.",
-    tiles: ["Menu drops soon", "Menu drops soon", "Menu drops soon"],
+    // TODO: confirm launch dishes + prices; swap illustrations for real photography
+    tiles: [
+      { key: "bowls", name: "Bowls", line: "A hot protein, rice or greens, one sauce. Built in minutes." },
+      { key: "shawarma", name: "Shawarma", line: "Wrapped to order and still warm when it reaches your lobby." },
+      { key: "biryani", name: "Biryani", line: "Fragrant rice, packed to arrive hot." },
+      { key: "beef", name: "Beef", line: "Sliced, seared and plated for the ride." },
+    ],
     // TODO: write "100% halal" only once confirmed
   },
   waitlist: {
