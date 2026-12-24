@@ -212,7 +212,7 @@ export default function Home() {
       <footer className="bg-ink pb-10 pt-16 text-white">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="grid gap-10 sm:grid-cols-4">
-            <div><Wordmark on="blue" bg="#1A1F36" className="h-12 w-auto" /></div>
+            <div><Wordmark on="blue" className="h-12 w-auto" /></div>
             <div>
               <p className="label text-yellow">Tada</p>
               <ul className="mt-3 space-y-2">

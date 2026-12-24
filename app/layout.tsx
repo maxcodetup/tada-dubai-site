@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     description: "Hot food at your lobby in 10 minutes. Dubai.",
     type: "website",
     locale: "en_AE",
-    images: [{ url: "/og.svg", width: 1200, height: 630, alt: "Tada. Hot food at your lobby in 10 minutes. Dubai." }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Tada. Hot food at your lobby in 10 minutes. Dubai." }],
   },
-  twitter: { card: "summary_large_image", title: "Tada | Hot food in 10 minutes in Dubai", images: ["/og.svg"] },
-  icons: { icon: "/icon.svg" },
+  twitter: { card: "summary_large_image", title: "Tada | Hot food in 10 minutes in Dubai", images: ["/og.png"] },
+  icons: { icon: "/icon.png", apple: "/apple-icon.png" },
 };
 
 export const viewport: Viewport = { themeColor: "#1F3FBF", width: "device-width", initialScale: 1 };
