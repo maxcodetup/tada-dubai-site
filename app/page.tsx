@@ -19,7 +19,7 @@ export default function Home() {
       {/* 4.1 Nav */}
       <header className="absolute inset-x-0 top-0 z-30">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8" aria-label="Main">
-          <a href="#top" aria-label="Tada home"><Wordmark on="blue" className="h-9 w-auto sm:h-11" /></a>
+          <a href="#top" aria-label="Tada home"><Wordmark on="blue" className="h-[43px] w-auto sm:h-[53px]" /></a>
           <ul className="hidden items-center gap-8 text-white md:flex">
             {c.nav.map((n) => (
               <li key={n.href}><a href={n.href} className="font-medium hover:underline">{n.label}</a></li>
@@ -212,7 +212,7 @@ export default function Home() {
       <footer className="bg-ink pb-10 pt-16 text-white">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="grid gap-10 sm:grid-cols-4">
-            <div><Wordmark on="blue" className="h-12 w-auto" /></div>
+            <div><Wordmark on="blue" className="h-[58px] w-auto" /></div>
             <div>
               <p className="label text-yellow">Tada</p>
               <ul className="mt-3 space-y-2">
