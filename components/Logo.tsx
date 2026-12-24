@@ -1,7 +1,7 @@
 // Slash-cut wordmark drawn as live text + SVG so colours swap per background.
 // The "!" is yellow; on white it gets a thin ink outline (per brand rules).
 
-export function Wordmark({ on = "blue", className = "" }: { on?: "blue" | "white" | "ink"; className?: string }) {
+export function Wordmark({ on = "blue", bg, className = "" }: { on?: "blue" | "white" | "ink"; bg?: string; className?: string }) {
   const letters = on === "white" ? "#1F3FBF" : "#FFFFFF";
   const bangStroke = on === "white" ? "#1A1F36" : "none";
   return (
@@ -20,7 +20,7 @@ export function Wordmark({ on = "blue", className = "" }: { on?: "blue" | "white
       <g fontFamily="var(--font-inter), Inter, system-ui, sans-serif" fontWeight={900} fontSize="64" letterSpacing="-3">
         <text x="2" y="58" fill={letters}>tada<tspan fill="#FEEE00" stroke={bangStroke} strokeWidth={on === "white" ? 1.5 : 0} dx="2">!</tspan></text>
         {/* slash cut across the letters */}
-        <polygon points="0,38 140,30 140,36 0,44" fill={on === "white" ? "#fff" : "#1F3FBF"} opacity={on === "ink" ? 0 : 1} />
+        <polygon points="0,38 140,30 140,36 0,44" fill={bg ?? (on === "white" ? "#fff" : "#1F3FBF")} opacity={on === "ink" ? 0 : 1} />
       </g>
     </svg>
   );
