@@ -5,9 +5,9 @@ export const content = {
   brand: "Tada",
   launchMonth: "TODO_MONTH", // TODO: confirm launch month
   launchYear: "2027",
-  email: "hello@tada.ae", // TODO: confirm contact email + domain
+  email: "rstanwar2345@gmail.com", // TODO: confirm contact email + domain
   tradeLicence: "TODO_TRADE_LICENCE", // TODO: trade licence number
-  careersLink: "mailto:hello@tada.ae?subject=Tada%20careers", // TODO: confirm careers link
+  careersLink: "mailto:rstanwar2345@gmail.com?subject=Tada%20careers", // TODO: confirm careers link
   social: {
     instagram: "https://instagram.com/", // TODO: handle
     linkedin: "https://linkedin.com/", // TODO: handle
