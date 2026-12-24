@@ -1,6 +1,6 @@
 import { content as c } from "@/lib/content";
 import { Wordmark } from "@/components/Logo";
-import { Fig, HeroMachine } from "@/components/Figures";
+import { Fig } from "@/components/Figures";
 import Countdown from "@/components/Countdown";
 import HeroVideo from "@/components/HeroVideo";
 import Waitlist from "@/components/Waitlist";
@@ -19,7 +19,7 @@ export default function Home() {
       {/* 4.1 Nav */}
       <header className="absolute inset-x-0 top-0 z-30">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8" aria-label="Main">
-          <a href="#top" aria-label="Tada home"><Wordmark on="blue" className="h-9 w-auto sm:h-11" /></a>
+          <a href="#top" aria-label="Tada home"><Wordmark on="ink" className="h-9 w-auto sm:h-11" /></a>
           <ul className="hidden items-center gap-8 text-white md:flex">
             {c.nav.map((n) => (
               <li key={n.href}><a href={n.href} className="font-medium hover:underline">{n.label}</a></li>
@@ -43,9 +43,8 @@ export default function Home() {
               <TrackLink href="#waitlist" event="cta_hero_waitlist" className={`${cta} bg-yellow text-ink`}>Join the waitlist</TrackLink>
               <TrackLink href="#kitchens" event="cta_hero_area_check" className={`${cta} border-2 border-white text-white`}>Is my building in?</TrackLink>
             </div>
-            <div className="mt-12 grid items-end gap-10 lg:grid-cols-2">
+            <div className="mt-12">
               <Countdown />
-              <HeroMachine className="w-full" />
             </div>
           </div>
         </section>

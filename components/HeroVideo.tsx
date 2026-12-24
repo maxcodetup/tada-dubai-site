@@ -17,10 +17,9 @@ export default function HeroVideo() {
       {/* Reduced-motion users get the still frame */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/hero-poster.jpg" alt="" className="absolute inset-0 hidden h-full w-full object-cover object-[60%_center] motion-reduce:block" />
-      {/* Legibility scrim: strong behind the copy, lighter on the right */}
-      <div className="absolute inset-0 bg-blue/40 mix-blend-multiply" />
-      <div className="absolute inset-0 bg-gradient-to-r from-blue/95 via-blue/55 to-transparent max-lg:from-blue/80 max-lg:to-blue/80" />
-      <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-blue/80 to-transparent" />
+      {/* Neutral legibility mask (no colour tint): even dim + a little extra behind the copy */}
+      <div className="absolute inset-0 bg-black/35" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-black/15 to-transparent max-lg:from-black/25 max-lg:to-black/25" />
     </div>
   );
 }
